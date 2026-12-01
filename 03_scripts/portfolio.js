@@ -7,7 +7,7 @@
         { title: 'The DocuSign Developer Library', media: 'Brand Design · Illustration', image: IMAGE_PATH + 'DocuSign/webPortfolio_docusign_frame_7.png', ratio: '1-1', forceImage: true, link: '/project-docusign' },
         { title: 'The Printed Forest', media: 'Personal Store', image: IMAGE_PATH + 'Printed Forest/webPortfolio_printedForest_bear.jpg', ratio: '1-1', forceImage: true, link: '/project-template' },
         { title: 'MetaMask', media: 'Graphic Design · Motion Design', video: IMAGE_PATH + 'Homepage/webPortfolio_MwM3.mp4', ratio: '9-16', link: '/project-metamask' },
-        { title: 'Consensys', media: 'Graphic Design · Motion Design · Web Design', image: IMAGE_PATH + 'Homepage/webPortfolio_consensys.png', ratio: '1-1', forceImage: true, link: '/project-consensys' },
+        { title: 'Consensys', media: 'Graphic Design · Motion Design · Web Design', image: IMAGE_PATH + 'Homepage/webPortfolio_consensys.jpg', ratio: '1-1', forceImage: true, link: '/project-consensys' },
         { title: 'Sovereignty — The Video Game', media: 'Brand Design · Illustration', image: IMAGE_PATH + 'Homepage/webPortfolio_soverienty_cover.png', ratio: '16-9', wide: true, forceImage: true, link: '/project-sovienty' },
         { title: 'C Stands for Corporation! Albertsons, Aetna, Toyota', media: 'Brand Design · Illustration', image: IMAGE_PATH + 'Homepage/webPortfolio_corporation.png', ratio: '1-1', forceImage: true, link: '/project-corporation' },
         { title: 'Ugly Dried Fruit', media: 'Packaging Design · Illustration', image: IMAGE_PATH + 'Homepage/webPortfolio_ugly_cover.png', ratio: '16-9', wide: true, forceImage: true, link: '/project-ugly-dried-fruit' },
