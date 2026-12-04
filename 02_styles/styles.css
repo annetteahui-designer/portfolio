@@ -1763,36 +1763,17 @@ h6 {
     grid-column: 1 / -1;
 }
 
-/* Tablet range only (1056–1311px, the 3-column tier above): the Playground work grid's
-   default auto-packing doesn't read well here — frame341+tile.jpg+flowerSpiky would end up
-   crammed onto one row with flowerRegular left alone on the next, CLR/Paratus's usual
-   two-thirds width leaves an awkward sliver of empty column, and the computerBlue gif/duckTile
-   pair (each normally two-thirds) can't share a row at all. Explicit placement fixes all three
-   specifically for this range; every other breakpoint keeps the default spans untouched. */
+/* Tablet range only (1056–1311px, the 3-column tier above): switch this specific grid to
+   2 columns so the frame341/tile.jpg, flowerSpiky/flowerRegular, and computerBlue/duckTile
+   pairs each fill the full row width edge-to-edge instead of sharing 2 of 3 columns with an
+   empty sliver left over. Plain tiles auto-flow to half-width each (full pair = full row);
+   CLR/Paratus's --wide span:2 now naturally means full-width-each (no override needed); only
+   computerBlue/duckTile need forcing down from their --wide span:2 to span:1 so they share
+   a row instead of each claiming the whole one. Every other breakpoint keeps the default
+   column count and spans untouched. */
 @media (min-width: 1056px) and (max-width: 1311px) {
-    #playground-work > .mosaic__tile:nth-child(1) {
-        grid-row: 1;
-        grid-column: 1;
-    }
-
-    #playground-work > .mosaic__tile:nth-child(2) {
-        grid-row: 1;
-        grid-column: 2;
-    }
-
-    #playground-work > .mosaic__tile:nth-child(3) {
-        grid-row: 2;
-        grid-column: 1;
-    }
-
-    #playground-work > .mosaic__tile:nth-child(4) {
-        grid-row: 2;
-        grid-column: 2;
-    }
-
-    #playground-work > .mosaic__tile:nth-child(6),
-    #playground-work > .mosaic__tile:nth-child(7) {
-        grid-column: 1 / -1;
+    #playground-work {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     #playground-work > .mosaic__tile:nth-child(13),
