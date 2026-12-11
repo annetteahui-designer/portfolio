@@ -2904,6 +2904,22 @@ body.is-dark-page .project-pagination__link:hover {
     border-radius: var(--radius-media);
 }
 
+/* Black letterboxed frame for a mockup screenshot that doesn't share its grid cell's usual
+   aspect ratio -- shows the whole image centered on black padding (object-fit: contain)
+   instead of letting object-fit: cover crop it, matching the look the previous asset had
+   baked into the jpg itself (a screenshot centered on a tall black canvas). */
+.project-media--letterbox {
+    background: #000;
+    padding: var(--spacing-07);
+    border-radius: var(--radius-media);
+    box-sizing: border-box;
+}
+
+.project-media--letterbox .project-media__image {
+    object-fit: contain;
+    border-radius: var(--spacing-02);
+}
+
 /* Live, interactive embed of an external site (research.ibm.com) — black letterboxing
    around the actual page like the video previews it sits beside, with the embedded page
    keeping its own native scroll inside the frame so visitors can scroll/click through it. */
@@ -3089,11 +3105,14 @@ body.is-dark-page .project-pagination__link:hover {
    item has no definite height to size its own aspect-ratio against. An instance without a
    forced aspect-ratio (the posters carousel) has indeterminate height instead, so stretch is
    a no-op there and sizing stays exactly as before. */
+/* Vertical padding only -- horizontal padding would clip whichever poster/circuit-breaker
+   tile is mid-scroll right at the frame's left/right edge, reading as the black frame
+   cropping it rather than the carousel just scrolling past. */
 .poster-showcase {
     display: flex;
     overflow: hidden;
     background: #000;
-    padding: var(--spacing-05);
+    padding: var(--spacing-05) 0;
     border-radius: var(--radius-media);
 }
 
@@ -3105,7 +3124,7 @@ body.is-dark-page .project-pagination__link:hover {
 
 @media (min-width: 672px) {
     .poster-showcase {
-        padding: var(--spacing-07);
+        padding: var(--spacing-07) 0;
     }
 
     .poster-showcase__grid {
@@ -3115,7 +3134,7 @@ body.is-dark-page .project-pagination__link:hover {
 
 @media (min-width: 1056px) {
     .poster-showcase {
-        padding: 64px var(--spacing-09);
+        padding: 64px 0;
     }
 
     .poster-showcase__grid {
@@ -3228,16 +3247,16 @@ body.is-dark-page .project-pagination__link:hover {
 /* Mobile: both tiles above are sized for desktop (560px / 348px-tall) — on a narrow phone
    that's wider than the whole screen, so only a sliver of each poster/circuit-breaker is
    ever visible at once, reading as oversized and cropped. Sizing to the showcase's own
-   available width (the page margin plus .poster-showcase's own padding, both sides) instead
-   shows each tile in full within the black frame, while the belt keeps scrolling through
-   them one at a time instead of streaming past as a filmstrip. */
+   available width (just the page margin now that .poster-showcase has no horizontal
+   padding of its own) instead shows each tile in full within the black frame, while the
+   belt keeps scrolling through them one at a time instead of streaming past as a filmstrip. */
 @media (max-width: 671px) {
     .asset-belt__item--poster {
-        width: calc(100vw - (var(--page-margin) * 2) - (var(--spacing-05) * 2));
+        width: calc(100vw - (var(--page-margin) * 2));
     }
 
     .asset-belt__item--circuit-breaker {
-        width: calc(100vw - (var(--page-margin) * 2) - (var(--spacing-05) * 2));
+        width: calc(100vw - (var(--page-margin) * 2));
         height: auto;
     }
 }
