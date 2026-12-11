@@ -5154,7 +5154,9 @@ body.show-media-weight .media-weight-flag {
     /* Shifted 2px down from the even var(--spacing-02) top/bottom split — this font's text
        sits visibly above the pill's true vertical centre otherwise. */
     padding: calc(var(--spacing-02) + 2px) var(--spacing-05) calc(var(--spacing-02) - 2px) var(--spacing-05);
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--tag-gap);
     font-family: var(--font-primary);
     font-weight: 400;
     color: var(--color-ink);
@@ -5164,6 +5166,20 @@ body.show-media-weight .media-weight-flag {
     border-radius: 999px;
     cursor: none;
     transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* External links (research.ibm.com) reuse the same brand-blue hover every other pill-shaped
+   link on the site uses (.nav-pill--blue). */
+.project-version-toggle__option:hover {
+    background-color: var(--color-blue);
+}
+
+.project-version-toggle__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
 }
 
 /* Mobile: four options (including the two-word "Granite Playground") don't fit the mobile
