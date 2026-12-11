@@ -5174,12 +5174,15 @@ body.show-media-weight .media-weight-flag {
     background-color: var(--color-hover);
 }
 
+/* Same optical nudge as .project-tags__icon -- Material Symbols glyphs sit low in their own
+   box relative to the label text next to them. */
 .project-version-toggle__icon {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     font-size: 16px;
     line-height: 1;
+    transform: translateY(-2px);
 }
 
 /* Mobile: four options (including the two-word "Granite Playground") don't fit the mobile
