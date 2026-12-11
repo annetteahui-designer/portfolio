@@ -5168,10 +5168,10 @@ body.show-media-weight .media-weight-flag {
     transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* External links (research.ibm.com) reuse the same brand-blue hover every other pill-shaped
-   link on the site uses (.nav-pill--blue). */
+/* External links (research.ibm.com) reuse the same blue the main nav uses on hover
+   (.nav-block:has(.nav-block__item:hover)). */
 .project-version-toggle__option:hover {
-    background-color: var(--color-blue);
+    background-color: var(--color-hover);
 }
 
 .project-version-toggle__icon {
