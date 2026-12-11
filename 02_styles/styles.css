@@ -3320,11 +3320,16 @@ body.is-dark-page .project-pagination__link:hover {
    a 2:1 rectangle per band. Both clusters are a stack of equal-height bands inside a
    container whose own ratio is just the sum of its bands', so the container ratio works out
    to (per-band ratio) : (band count) once stacked. */
+/* Height matches DocuSign's .color-belt strips (aspect-ratio: 1000 / 77, ~81px at this
+   content width) -- hardcoded rather than the same aspect-ratio approach because this strip's
+   own width is intrinsic/content-driven (flex: 0 0 auto, wider than the viewport for the
+   scroll), not constrained by its parent the way .color-belt's 100%-width strip is, so height
+   can't cleanly derive from aspect-ratio here. */
 .ibm-palette {
     display: flex;
     flex: 0 0 auto;
     align-items: stretch;
-    height: 120px;
+    height: 81px;
 }
 
 .ibm-palette__swatch {
