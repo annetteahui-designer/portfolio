@@ -3440,6 +3440,17 @@ body.is-dark-page .project-pagination__link:hover {
     animation-duration: 14s;
 }
 
+/* Opt-in (data-lazy-scroll, see asset-belt-lazy-scroll.js): the belt sits paused until the
+   visitor scrolls near it, instead of looping from page load whether or not anyone's
+   watching yet. */
+.asset-belt[data-lazy-scroll] .asset-belt__track {
+    animation-play-state: paused;
+}
+
+.asset-belt[data-lazy-scroll].is-scrolling .asset-belt__track {
+    animation-play-state: running;
+}
+
 .asset-belt__item img {
     display: block;
     width: 100%;
