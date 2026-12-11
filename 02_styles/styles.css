@@ -3499,8 +3499,18 @@ body.is-dark-page .project-pagination__link:hover {
     color: var(--color-ink);
     text-decoration: none;
     background: var(--color-line);
+    border: none;
     border-radius: 999px;
     transition: background-color 0.25s ease;
+}
+
+/* This class was only ever an <a> until the "See more" reveal button reused it on a real
+   <button> -- without this reset the browser's native button chrome (an outset border,
+   appearance: auto) shows through on top of the pill styling above. */
+button.project-pagination__link {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: none;
 }
 
 .project-pagination__link:hover {
