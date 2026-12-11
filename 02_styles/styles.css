@@ -3119,6 +3119,11 @@ body.is-dark-page .project-pagination__link:hover {
     border-radius: var(--radius-media);
 }
 
+/* the display:flex rule above would otherwise win over the [hidden] attribute */
+.poster-showcase[hidden] {
+    display: none;
+}
+
 .poster-showcase__grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
