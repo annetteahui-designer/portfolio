@@ -2909,6 +2909,9 @@ body.is-dark-page .project-pagination__link:hover {
    instead of letting object-fit: cover crop it, matching the look the previous asset had
    baked into the jpg itself (a screenshot centered on a tall black canvas). */
 .project-media--letterbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: #000;
     padding: var(--spacing-07);
     border-radius: var(--radius-media);
