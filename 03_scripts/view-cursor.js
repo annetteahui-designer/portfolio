@@ -47,6 +47,15 @@
             }
         },
         {
+            // over the volume button itself: always "Mute" or "Unmute" -- checked before the
+            // wide-area media target below so hovering/clicking it never also forwards to the
+            // play/pause button the way the wide area does.
+            find: function (node) { return nearest(node, '.project-video__volume'); },
+            label: function (el) {
+                return (el.getAttribute('aria-label') || 'Mute').split(' ')[0];
+            }
+        },
+        {
             // any element can name its own action: the About face reads "Feed" / "Spin", and
             // removes the attribute while its animation is playing so the circle steps aside
             find: function (node) { return nearest(node, '[data-cursor-label]'); },

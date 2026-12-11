@@ -5046,6 +5046,49 @@ body.show-media-weight .media-weight-flag {
     display: none;
 }
 
+/* Mute/unmute button — opt-in per video (data-volume-toggle), for the few videos that carry
+   intentional audio rather than the usual silent decorative loop. Same button chrome as
+   .project-video__toggle, mirrored to the left so the two can sit on the same bottom edge
+   without colliding. Follows the same call-to-action convention: the state that invites a
+   click gets the solid circle (paused -> circle on .project-video__toggle; muted, the
+   default here -> circle on this button), the other state is a plain drop-shadowed icon. */
+.project-video__volume {
+    z-index: 2;
+    position: absolute;
+    left: var(--spacing-05);
+    bottom: var(--spacing-05);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    color: #fff;
+    background-color: transparent;
+    border: none;
+    border-radius: 999px;
+    cursor: none;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-video__volume .material-symbols-outlined {
+    font-size: 16px;
+    font-variation-settings: 'FILL' 1;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
+/* Muted (the default) — a solid white circle behind a black icon, same as the paused
+   play/pause button, inviting the click that turns sound on. */
+.project-video__volume.is-video-muted {
+    color: #0f0f0f;
+    background-color: #fff;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25), 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.project-video__volume.is-video-muted .material-symbols-outlined {
+    filter: none;
+}
+
 /* a video inside a Playground strip tile: the wrapper takes the tile's height and shrinks to the
    video's width, so the button sits on the video's corner and the strip's item widths don't change */
 .paged-strip__item .project-video {
