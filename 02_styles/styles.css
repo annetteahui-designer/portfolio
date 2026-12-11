@@ -5154,9 +5154,11 @@ body.show-media-weight .media-weight-flag {
     /* Shifted 2px down from the even var(--spacing-02) top/bottom split — this font's text
        sits visibly above the pill's true vertical centre otherwise. */
     padding: calc(var(--spacing-02) + 2px) var(--spacing-05) calc(var(--spacing-02) - 2px) var(--spacing-05);
+    display: inline-block;
     font-family: var(--font-primary);
     font-weight: 400;
     color: var(--color-ink);
+    text-decoration: none;
     background: var(--color-line);
     border: none;
     border-radius: 999px;
