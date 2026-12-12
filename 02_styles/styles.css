@@ -2923,10 +2923,6 @@ body.is-dark-page .project-pagination__link:hover {
     border-radius: var(--spacing-02);
 }
 
-.project-media--letterbox--gray10 {
-    background: #F4F4F4;
-}
-
 /* Live, interactive embed of an external site (research.ibm.com) — black letterboxing
    around the actual page like the video previews it sits beside, with the embedded page
    keeping its own native scroll inside the frame so visitors can scroll/click through it. */
@@ -3121,10 +3117,6 @@ body.is-dark-page .project-pagination__link:hover {
     background: #000;
     padding: var(--spacing-05) 0;
     border-radius: var(--radius-media);
-}
-
-.poster-showcase--gray10 {
-    background: #F4F4F4;
 }
 
 /* the display:flex rule above would otherwise win over the [hidden] attribute */
