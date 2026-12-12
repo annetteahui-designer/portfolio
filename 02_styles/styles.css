@@ -3513,6 +3513,27 @@ button.project-pagination__link {
     cursor: none;
 }
 
+/* The Art section's and Circuit Breaker's See more/Show less reveal buttons carry a fixed
+   32px gap (inline style) on both sides -- shrink it to 16px on mobile to match the grid's
+   own --page-gutter at this breakpoint. The !important is only to outrank the inline style
+   itself; nothing else targets these at this breakpoint.
+   Each gap only gets the override on whichever side actually supplies it -- these buttons are
+   inline-flex, not block boxes, so their margin never collapses with the next sibling's the
+   way two block margins would; putting the same gap on both sides would double it. */
+@media (max-width: 671px) {
+    [data-reveal-target="art-blog-more"] {
+        margin-top: 16px !important;
+    }
+
+    #art-blog-more {
+        margin-top: 16px !important;
+    }
+
+    [data-reveal-target="circuit-breaker-showcase"] {
+        margin-bottom: 16px !important;
+    }
+}
+
 .project-pagination__link:hover {
     background: var(--color-hover);
 }
