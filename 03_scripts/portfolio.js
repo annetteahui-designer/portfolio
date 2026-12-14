@@ -3,7 +3,7 @@
     var USE_PLACEHOLDERS = true;
 
     var WORK_ITEMS = [
-        { title: 'IBM Research', media: 'Brand Design · Graphic Design · Web Design · Illustration · Motion Design', video: IMAGE_PATH + 'Homepage/lunar_1x1_blackAndWhite.mp4', mobileVideo: IMAGE_PATH + '01_IBM/Graphics/blogArt_lunarFM_1080X1080.mp4', ratio: '1-1', wide: true, link: '/project-ibm-research' },
+        { title: 'IBM Research', media: 'Brand Design · Graphic Design · Web Design · Illustration · Motion Design', video: IMAGE_PATH + 'Homepage/webPortfolio_lunar_1x1_blackAndWhite.mp4', mobileVideo: IMAGE_PATH + '01_IBM/Graphics/blogArt_lunarFM_1080X1080.mp4', ratio: '1-1', wide: true, link: '/project-ibm-research' },
         { title: 'The DocuSign Developer Library', media: 'Brand Design · Illustration', image: IMAGE_PATH + 'DocuSign/webPortfolio_docusign_frame_7.png', ratio: '1-1', forceImage: true, link: '/project-docusign' },
         { title: 'The Printed Forest', media: 'Personal Store', image: IMAGE_PATH + 'Printed Forest/webPortfolio_printedForest_bear.jpg', ratio: '1-1', forceImage: true, link: '/project-template' },
         { title: 'MetaMask', media: 'Graphic Design · Motion Design', video: IMAGE_PATH + 'Homepage/webPortfolio_MwM3.mp4', ratio: '9-16', link: '/project-metamask' },
