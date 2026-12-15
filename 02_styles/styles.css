@@ -4039,10 +4039,10 @@ body.hide-cursor-dot .cursor-dot {
     opacity: 0;
 }
 
-/* The toggle bar itself is hidden from every visitor by default — only pressing D
+/* The toggle bar itself is hidden from every visitor by default — only Cmd/Ctrl+Shift+D
    (dev-hotkeys.js) reveals it, so the dev tools never show up for someone just browsing the
    live site. The reveal is remembered in localStorage, so it stays visible across reloads for
-   whoever turned it on, without needing to press D again on every page. */
+   whoever turned it on, without needing the chord again on every page. */
 body.dev-ui-visible .dev-toggles {
     display: flex;
 }
